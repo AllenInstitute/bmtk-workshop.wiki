@@ -18,6 +18,7 @@
 - [ ] A  longer presentation and a deeper dive into BMTK’s architecture?
 - [ ] Some attendees wanted more time dedicated to scientific talks and tutorial presentations than hands-on work on tutorials.
 - [ ] Have information available about participants.
+- [ ] Merge the two surveys into one.
 
 
 ***
